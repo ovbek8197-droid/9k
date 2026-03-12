@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тогуз коргоол</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Тогуз коргоол</h1>
+        
+        <div class="settings">
+            <label for="difficulty">Уровень сложности:</label>
+            <select id="difficulty">
+                <option value="easy">Лёгкий</option>
+                <option value="medium">Средний</option>
+                <option value="hard">Сложный</option>
+            </select>
+            <button id="newGame">Новая игра</button>
+        </div>
+
+        <div class="game-board">
+            <!-- Лунки компьютера -->
+            <div class="player-row computer">
+                <div class="score" id="computerScore">0</div>
+                <div class="pits">
+                    <div class="pit" data-index="0"><span class="count">9</span></div>
+                    <div class="pit" data-index="1"><span class="count">9</span></div>
+                    <div class="pit" data-index="2"><span class="count">9</span></div>
+                    <div class="pit" data-index="3"><span class="count">9</span></div>
+                    <div class="pit" data-index="4"><span class="count">9</span></div>
+                    <div class="pit" data-index="5"><span class="count">9</span></div>
+                    <div class="pit" data-index="6"><span class="count">9</span></div>
+                    <div class="pit" data-index="7"><span class="count">9</span></div>
+                    <div class="pit" data-index="8"><span class="count">9</span></div>
+                </div>
+            </div>
+
+            <!-- Лунки игрока -->
+            <div class="player-row player">
+                <div class="score" id="playerScore">0</div>
+                <div class="pits">
+                    <div class="pit" data-index="0"><span class="count">9</span></div>
+                    <div class="pit" data-index="1"><span class="count">9</span></div>
+                    <div class="pit" data-index="2"><span class="count">9</span></div>
+                    <div class="pit" data-index="3"><span class="count">9</span></div>
+                    <div class="pit" data-index="4"><span class="count">9</span></div>
+                    <div class="pit" data-index="5"><span class="count">9</span></div>
+                    <div class="pit" data-index="6"><span class="count">9</span></div>
+                    <div class="pit" data-index="7"><span class="count">9</span></div>
+                    <div class="pit" data-index="8"><span class="count">9</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="status" id="status">Ваш ход</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
